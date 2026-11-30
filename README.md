@@ -91,6 +91,8 @@ Six supervised classification models from `scikit-learn` were trained and evalua
 | **5** | **Multinomial Naive Bayes** | **67.36%** (`0.6736`) | 0.44 | 0.61 |
 | **6** | **K-Nearest Neighbors (KNN)** | **66.94%** (`0.6694`) | 0.58 | 0.66 |
 
+<img width="632" height="607" alt="image" src="https://github.com/user-attachments/assets/f106b8ef-3407-413e-8a14-0f3c5d3232d8" />
+
 ### Key Takeaways
 - **Best Overall Performer:** **Random Forest** achieved the highest test accuracy (**75.21%**) and highest weighted F1-score (**0.73**), followed closely by **Logistic Regression** (**73.45%**) and **SVM** (**72.42%**).
 - **Impact of Class Imbalance:** Most models achieved high recall on the majority `neutral` class (`0.80–0.98`), while recall on the minority `negative` class was lower—particularly for `MultinomialNB` (`0.03` recall) and `LogisticRegression` (`0.34` recall).
